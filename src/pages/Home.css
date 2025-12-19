@@ -1,0 +1,136 @@
+
+.phrase-section {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 40px 0;
+  position: relative;
+}
+
+.section-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  color: var(--pine-teal);
+  margin-bottom: 24px;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}
+
+.phrase-bubble {
+  background: rgba(58, 90, 64, 0.8);
+  backdrop-filter: var(--glass-blur);
+  padding: 40px 60px;
+  border-radius: 40px;
+  display: inline-block;
+  max-width: 700px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  position: relative;
+  z-index: 2;
+}
+
+.phrase-text {
+  font-family: "Open Sans", sans-serif; 
+  font-size: 1.5rem; 
+  font-weight: 400;
+  font-style: italic; 
+  margin: 0 0 15px 0;
+  line-height: 1.6;
+}
+
+.phrase-author {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.4rem;
+  color: var(--dry-sage);
+  letter-spacing: 1px;
+}
+
+
+.decorative-circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+  z-index: 0;
+}
+.circle-1 {
+  width: 250px;
+  height: 250px;
+  background: var(--dry-sage);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.6;
+}
+.circle-2 {
+  width: 150px;
+  height: 150px;
+  background: var(--fern);
+  top: 10%; right: 20%;
+  opacity: 0.5;
+}
+
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  
+  border-radius: 24px;
+  padding: 32px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  height: 100px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  border-color: #fff;
+}
+
+.card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, var(--dust-grey), #fff);
+  color: var(--hunter-green);
+  box-shadow: inset 0 2px 4px rgba(255,255,255,0.8), 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.card-content h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.8rem;
+  margin: 0 0 4px 0;
+  color: var(--pine-teal);
+  letter-spacing: 1px;
+}
+
+.card-content p {
+  font-family: "Open Sans", sans-serif; 
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--hunter-green);
+  margin: 0;
+  opacity: 0.9;
+}

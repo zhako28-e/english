@@ -1,0 +1,125 @@
+/* src/pages/Progress.css */
+
+/* Сетка статистики */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Карточка статистики */
+.stat-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  
+  padding: 40px;
+  border-radius: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+  min-height: 200px;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.6);
+  border-color: #fff;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+  font-family: var(--font-display);
+  color: var(--hunter-green);
+  font-size: 1.5rem;
+  margin: 0;
+  letter-spacing: 1px;
+  opacity: 0.8;
+  text-transform: uppercase;
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 6rem;
+  font-weight: 400;
+  color: var(--pine-teal);
+  margin: 0;
+  line-height: 1;
+  text-shadow: 2px 4px 0px rgba(255,255,255,0.5);
+}
+
+/* --- Секция запуска теста --- */
+.progress-actions {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.action-title {
+    font-size: 1.2rem;
+    color: var(--hunter-green);
+    margin-bottom: 20px;
+}
+
+/* --- Стили для Квиза (Таймер, Опции) --- */
+.quiz-heading {
+   font-family: var(--font-display);
+   font-size: 2.5rem;
+   color: var(--pine-teal);
+   margin: 30px 0;
+}
+
+.timer-container {
+    width: 100%;
+    max-width: 500px;
+    height: 14px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 7px;
+    margin-bottom: 40px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.timer-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--fern), var(--hunter-green)); 
+  border-radius: 7px;
+  transition: width 1s linear;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  width: 100%;
+  max-width: 700px;
+  margin-top: 20px;
+}
+
+.btn-option {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 24px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--pine-teal);
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.btn-option:hover {
+  background: white;
+  border-color: var(--fern);
+  color: var(--fern);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(88, 129, 87, 0.2);
+}
